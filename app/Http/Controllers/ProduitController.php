@@ -101,6 +101,15 @@ class ProduitController extends Controller
         return view('admin.liste', compact('produit'));
 
     }
+
+
+    public function categorie($id)
+    {
+        $categorie = Category::with('produits')->findOrFail($id);
+
+        return view('categorie_produits', compact('categorie'));
+    }
+
     
    
 

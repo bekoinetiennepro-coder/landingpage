@@ -33,3 +33,10 @@ Route::get('modifier_cat/{id}',[CategorieController::class,'update_cat']);
 route::post('udpateprod_cat/{id}',[CategorieController::class,'modif_cat'])->name('update.Prod_cat');
 route::get('sup_cat/{id}',[CategorieController::class,'delete_cat']);
 
+
+
+#gestion des details
+
+Route::get('/categorie/{id}', [ProduitController::class, 'categorie'])
+     ->name('categorie.produits');
+
