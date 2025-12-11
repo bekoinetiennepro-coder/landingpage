@@ -7,7 +7,7 @@
     <h2>{{ $categorie->libelle }}</h2>
     <hr>
 
-    <div class="row">
+    <div class="row" style="background-color: red">
         @forelse($categorie->produits as $produit)
             <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                 <div class="card">

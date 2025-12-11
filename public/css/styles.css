@@ -79,13 +79,13 @@
         color: rgb(17, 26, 152) !important;
         text-transform: uppercase;
     }
-    .imageprincipale {
+    .princ{
         height: 30vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
     }
-
+    
 }
 
 @media (min-width: 351px )and (max-width: 576px) { 
@@ -100,8 +100,8 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
-        height: 40vh;
+    .princ {
+        height: 30vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
@@ -244,9 +244,51 @@
     .boutonactivites{
         display: none;
     }
-
+      .category-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    padding: 10px 0;
+    border-bottom: 2px solid #eee;
+    overflow-x: auto;
+    white-space: nowrap;
 }
 
+.category-btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.category-btn.active {
+    background: #DA6E00;
+    color: white;
+    border-color: #DA6E00;
+}
+
+.nav-btn {
+    background-color: #DA6E00;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #b65a00;
+}
+}
 
 /* les petits écrans */
 @media (min-width: 577px) and (max-width:768px){
@@ -262,8 +304,8 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
-        height: 50vh;
+    .princ {
+        height: 30vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
@@ -429,8 +471,8 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
-        height: 60vh;
+    .princ{
+        height: 40vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
@@ -577,8 +619,8 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
-        height: 70vh;
+    .princ {
+        height: 50vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
@@ -760,7 +802,7 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
+    .princ {
         height: 30vh;
         margin-top: 4px;
         object-fit: cover;
@@ -892,7 +934,6 @@
         font-size: 14px;
     }
     
-    
 
 }
 
@@ -910,19 +951,13 @@
     /* DEBUT SECTION 1 */
 
     /* debut Image principal accueil */
-    .imageprincipale {
-        height: 80vh;
+    .princ {
+        height: 40vh;
         margin-top: 2px;
         object-fit: cover;
         filter: brightness(50%);   
     }
 
-    .princ{
-        height: 250px;
-        width: 1200px;
-
-    }
-  
        /* Fin Image principal accueil */
 
 
@@ -1103,9 +1138,6 @@
 .product-card:hover img {
     transform: scale(1.15);
 }
-
-   
-
 
 }
 
