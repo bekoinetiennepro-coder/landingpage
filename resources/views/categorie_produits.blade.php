@@ -7,10 +7,19 @@
     <h2>{{ $categorie->libelle }}</h2>
     <hr>
 
-    <div class="row" style="background-color: red">
+    <div class="row" style="background-color:#DA6E00 ">
         @forelse($categorie->produits as $produit)
-            <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
-                <div class="card">
+                @php
+                        $prix = floatval($produit->prix);
+                        $promo = floatval($produit->prix_promo);
+                        $reduction = ($promo > 0) ? round((($prix - $promo) / $prix) * 100) : 0;
+                    @endphp
+            <div class="col-lg-2 col-md-4 col-sm-6 mb-4 mt-3">
+                <div class="card product-card">
+                    {{-- BADGE REDUCTION --}}
+                            @if($produit->prix_promo)
+                                <div class="reduc-badge" style="background-color: #DA6E00"> -{{ $reduction }}% </div>
+                            @endif
 
                     <img src="{{ asset('storage/' . $produit->image) }}"
                          class="card-img-top"
@@ -31,6 +40,8 @@
                                 {{ $produit->prix }} FCFA
                             </span>
                         @endif
+                        <a href="#" class="btn w-100" style="background-color:#222d5a; color:#ffffff">Ajouter</a>
+
                     </div>
 
                 </div>

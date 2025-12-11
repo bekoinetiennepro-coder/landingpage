@@ -85,6 +85,19 @@
         object-fit: cover;
         filter: brightness(50%);   
     }
+    .reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
+}
     
 }
 
@@ -288,6 +301,19 @@
 .nav-btn:hover {
     background-color: #b65a00;
 }
+.reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
+}
 }
 
 /* les petits écrans */
@@ -454,6 +480,19 @@
     .boutonactivites{
         display: none;
     }
+    .reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
+    }
 
 }
 
@@ -601,6 +640,19 @@
         color: rgb(255, 255, 255);
         font-size: 14px;
     }
+    .reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
+}
 
 }
 
@@ -784,7 +836,19 @@
 @keyframes spin {
     100% { transform: rotate(360deg); }
 }
-
+.reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
+}
 
 }
 
@@ -932,6 +996,19 @@
         text-align: center; 
         color: rgb(255, 255, 255);
         font-size: 14px;
+    }
+    .reduc-badge {
+        position: relative;
+        top: 10px;
+        left: 10px;
+        background: #222d5a;
+        color: white;
+        padding: 5px 12px;
+        font-weight: bold;
+        border-radius: 5px;
+        font-size: 14px;
+        z-index: 10;
+        width: 65px;
     }
     
 
@@ -1137,6 +1214,19 @@
 
 .product-card:hover img {
     transform: scale(1.15);
+}
+.reduc-badge {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #222d5a;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 10;
+    width: 65px;
 }
 
 }

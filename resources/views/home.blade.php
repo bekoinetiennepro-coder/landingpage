@@ -57,14 +57,14 @@
 
         <div class="category-section" data-category="cat-{{ $categorie->id }}">
 
-            <div class="row" style="background-color: #DA6E00; border-radius: 10px;">
-                <div class="col-lg-11">
-                    <h3 class="mt-1 titrecate" style="color:#222d5a; font-weight: bold;">
+            <div class="row" style="background-color: #222d5a; border-radius: 10px;">
+                <div class="col-lg-11 col-12">
+                    <h3 class="mt-1 titrecate" style="color:#ffffff; font-weight: bold;">
                         {{ $categorie->libelle }}
                     </h3>
                 </div>
 
-                <div class="col-lg-1 text-end">
+                <div class="col-lg-1 col-12 text-end mb-7">
                     <a href="{{ route('categorie.produits', $categorie->id) }}"
                        style="text-decoration: none; color:#ffffff; font-weight: bold;">
                        Voir plus
@@ -119,7 +119,7 @@
                                     @endif
                                 </p>
 
-                                <a href="#" class="btn btn-primary w-100">Ajouter</a>
+                                <a href="#" class="btn w-100" style="background-color:#DA6E00; color:#ffffff">Ajouter</a>
                             </div>
 
                         </div>
